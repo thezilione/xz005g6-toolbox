@@ -1,10 +1,15 @@
-/* Claro Edition release candidate — visual review pending.
- * Keep native theme colors, hover, disabled and contrast rules.
- * Apply only to CE action groups; no global vendor style override. */
-.ce-action-row{display:flex!important;align-items:center;flex-wrap:wrap;gap:6px;clear:both;float:none!important;position:relative!important;height:auto!important;min-height:30px;margin:12px 0!important;overflow:visible!important;}
-.ce-action-row>.button-container{display:inline-flex!important;float:none!important;position:static!important;margin:0!important;height:auto!important;width:auto!important;}
-button.ce-action{width:auto!important;min-width:90px;max-width:100%;padding:0 12px!important;box-sizing:border-box;line-height:normal!important;white-space:nowrap;position:relative!important;float:none!important;}
-button.ce-action span{display:inline!important;float:none!important;position:static!important;visibility:visible!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;line-height:normal!important;}
-#ceLogForm>.ce-log-field{display:block;clear:both;position:relative;float:none!important;min-height:34px;height:auto!important;margin:0 0 6px!important;overflow:visible!important;}
-#ceLogCaptureState{clear:both;float:none!important;position:static!important;height:auto!important;margin:12px 0!important;}
-#ceLogTable td:last-child{text-align:left;overflow-wrap:anywhere;}
+/* Scoped Claro Edition UI correction. Static Chromium checks passed with
+ * archived native styles; actual device browser qualification pending.
+ * Apply only to the CE action groups, not all vendor buttons. */
+.ce-native-actions{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:6px;clear:both;position:relative;float:none;height:auto;min-height:30px;margin:16px 0;overflow:visible}
+.ce-native-actions>div.button-container{margin:0;display:block;position:static;float:none;width:auto;height:auto}
+.ce-native-actions button.tp-btn-custom{width:auto;min-width:90px;padding:0 12px;line-height:normal;white-space:nowrap;box-sizing:border-box}
+.ce-native-actions button.tp-btn-custom span{display:inline;position:static;float:none;line-height:normal}
+.ce-native-actions button.nd{display:none}
+.ce-native-note{clear:both;position:static;float:none;line-height:1.5;height:auto;margin:10px 0}
+#ceLogForm>.ce-log-field>b.l{display:inline-block;width:218px;font-weight:normal;color:#36444b;font-size:12px}
+#ceLogForm>.ce-log-field{display:block;clear:both;position:relative;float:none;min-height:36px;height:auto;margin:0 0 4px;overflow:visible}
+#ceLogForm .ce-native-actions{justify-content:flex-end}
+#ceLogCaptureState{display:block;clear:both;float:none;position:static;height:auto;margin:10px 0}
+#ceLogTable td:last-child{text-align:left;overflow-wrap:anywhere}
+.s_device_information .pure-control-group>b.l{display:inline-block;width:218px;font-weight:normal;font-size:12px;color:#36444b}
