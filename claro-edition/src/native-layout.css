@@ -1,0 +1,10 @@
+/* Claro Edition release candidate — visual review pending.
+ * Keep native theme colors, hover, disabled and contrast rules.
+ * Apply only to CE action groups; no global vendor style override. */
+.ce-action-row{display:flex!important;align-items:center;flex-wrap:wrap;gap:6px;clear:both;float:none!important;position:relative!important;height:auto!important;min-height:30px;margin:12px 0!important;overflow:visible!important;}
+.ce-action-row>.button-container{display:inline-flex!important;float:none!important;position:static!important;margin:0!important;height:auto!important;width:auto!important;}
+button.ce-action{width:auto!important;min-width:90px;max-width:100%;padding:0 12px!important;box-sizing:border-box;line-height:normal!important;white-space:nowrap;position:relative!important;float:none!important;}
+button.ce-action span{display:inline!important;float:none!important;position:static!important;visibility:visible!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;line-height:normal!important;}
+#ceLogForm>.ce-log-field{display:block;clear:both;position:relative;float:none!important;min-height:34px;height:auto!important;margin:0 0 6px!important;overflow:visible!important;}
+#ceLogCaptureState{clear:both;float:none!important;position:static!important;height:auto!important;margin:12px 0!important;}
+#ceLogTable td:last-child{text-align:left;overflow-wrap:anywhere;}
