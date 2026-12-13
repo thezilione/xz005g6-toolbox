@@ -29,3 +29,9 @@ Publish original project source and reproducible patches, build/test instruction
 - [ ] Complete source/license review and publish reproducible installation and recovery documentation.
 
 No public release or installable image is provided by this document.
+
+## Latest qualification checkpoint — 2026-12-13
+
+On the installed pre-polish candidate, direct HTTPS password sessions passed: authenticated login (3.85 s), anonymous status rejection, authenticated status, logout, replay rejection, and unchanged boot environment. One local CA is used; no client certificate or SOCKS proxy is needed. A local antivirus TLS interception caused a certificate mismatch; an address-specific exclusion resolved that issue. Windows Schannel then required `--ssl-revoke-best-effort` for the private CA test, preserving CA, address and validity checks. No global TLS verification bypass was used. Browser qualification remains pending.
+
+The eight UI overlays passed exact-source hash checks on the build host. A new offline-only pack is being prepared; compressed size, signed transition, physical UI checks, persistent acceptance and controlled reboot remain release gates. The previous NTP observation was 14.35 ms median offset with zero pending slew. None of these results authorizes a public installation release.
